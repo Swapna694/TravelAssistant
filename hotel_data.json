@@ -1,0 +1,266 @@
+{
+  "hotels": {
+    "Bengaluru": {
+      "name": "Lakeview Residency",
+      "address": "12 MG Road, Bengaluru, Karnataka",
+      "phone": "+91 80 5555 0100",
+      "check_in_time": "14:00",
+      "check_out_time": "11:00",
+      "amenities": [
+        "Free Wi-Fi",
+        "Breakfast included",
+        "Swimming pool",
+        "Gym",
+        "Airport pickup (paid)"
+      ],
+      "policies": [
+        "Free cancellation up to 24 hours before check-in.",
+        "Valid government photo ID required at check-in.",
+        "Pets are not allowed.",
+        "Early check-in and late check-out are subject to availability."
+      ]
+    },
+    "Delhi": {
+      "name": "Hotel Delhi Central",
+      "address": "Connaught Place, New Delhi",
+      "phone": "+91 11 5555 0200",
+      "check_in_time": "14:00",
+      "check_out_time": "11:00",
+      "amenities": [
+        "Free Wi-Fi",
+        "Breakfast included",
+        "Gym"
+      ],
+      "policies": [
+        "Free cancellation up to 24 hours before check-in.",
+        "Valid government photo ID required at check-in."
+      ]
+    },
+    "Mumbai": {
+      "name": "Hotel Mumbai Bay",
+      "address": "Marine Drive, Mumbai, Maharashtra",
+      "phone": "+91 22 5555 0300",
+      "check_in_time": "14:00",
+      "check_out_time": "11:00",
+      "amenities": [
+        "Free Wi-Fi",
+        "Breakfast included",
+        "Sea view rooms"
+      ],
+      "policies": [
+        "Free cancellation up to 24 hours before check-in.",
+        "Valid government photo ID required at check-in."
+      ]
+    }
+  },
+  "rooms": [
+    {
+      "id": "101",
+      "city": "Bengaluru",
+      "type": "Standard",
+      "price_per_night": 3500,
+      "capacity": 2,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi"
+      ]
+    },
+    {
+      "id": "102",
+      "city": "Bengaluru",
+      "type": "Standard",
+      "price_per_night": 3500,
+      "capacity": 2,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi"
+      ]
+    },
+    {
+      "id": "201",
+      "city": "Bengaluru",
+      "type": "Deluxe",
+      "price_per_night": 5500,
+      "capacity": 3,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi",
+        "Balcony"
+      ]
+    },
+    {
+      "id": "202",
+      "city": "Bengaluru",
+      "type": "Deluxe",
+      "price_per_night": 5500,
+      "capacity": 3,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi",
+        "Lake view"
+      ]
+    },
+    {
+      "id": "301",
+      "city": "Bengaluru",
+      "type": "Suite",
+      "price_per_night": 9500,
+      "capacity": 4,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi",
+        "Living room",
+        "Bathtub"
+      ]
+    },
+    {
+      "id": "302",
+      "city": "Bengaluru",
+      "type": "Family",
+      "price_per_night": 7000,
+      "capacity": 5,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi",
+        "Two bedrooms"
+      ]
+    },
+    {
+      "id": "501",
+      "city": "Delhi",
+      "type": "Standard",
+      "price_per_night": 3800,
+      "capacity": 2,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi"
+      ]
+    },
+    {
+      "id": "502",
+      "city": "Delhi",
+      "type": "Deluxe",
+      "price_per_night": 5800,
+      "capacity": 3,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi",
+        "Breakfast"
+      ]
+    },
+    {
+      "id": "503",
+      "city": "Delhi",
+      "type": "Suite",
+      "price_per_night": 9800,
+      "capacity": 4,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi",
+        "Living room"
+      ]
+    },
+    {
+      "id": "601",
+      "city": "Mumbai",
+      "type": "Standard",
+      "price_per_night": 4200,
+      "capacity": 2,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi"
+      ]
+    },
+    {
+      "id": "602",
+      "city": "Mumbai",
+      "type": "Deluxe",
+      "price_per_night": 6500,
+      "capacity": 3,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi",
+        "Sea view"
+      ]
+    },
+    {
+      "id": "603",
+      "city": "Mumbai",
+      "type": "Suite",
+      "price_per_night": 10500,
+      "capacity": 4,
+      "amenities": [
+        "AC",
+        "TV",
+        "Wi-Fi",
+        "Living room",
+        "Sea view"
+      ]
+    }
+  ],
+  "bookings": [
+    {
+      "booking_id": "B001",
+      "guest_name": "Rahul Sharma",
+      "room_id": "102",
+      "check_in": "2026-12-15",
+      "check_out": "2026-12-18",
+      "status": "confirmed"
+    },
+    {
+      "booking_id": "B002",
+      "guest_name": "Priya Nair",
+      "room_id": "201",
+      "check_in": "2026-12-20",
+      "check_out": "2026-12-24",
+      "status": "confirmed"
+    },
+    {
+      "booking_id": "B003",
+      "guest_name": "Arjun Mehta",
+      "room_id": "301",
+      "check_in": "2026-12-12",
+      "check_out": "2026-12-14",
+      "status": "confirmed"
+    },
+    {
+      "booking_id": "B004",
+      "guest_name": "Swap",
+      "room_id": "302",
+      "check_in": "2026-12-11",
+      "check_out": "2026-12-12",
+      "status": "confirmed"
+    },
+    {
+      "booking_id": "B005",
+      "guest_name": "Gautham Rav",
+      "room_id": "501",
+      "check_in": "2026-12-15",
+      "check_out": "2026-12-17",
+      "status": "confirmed",
+      "trip_id": 3,
+      "city": "Delhi"
+    },
+    {
+      "booking_id": "B006",
+      "guest_name": "Vikram Shande",
+      "room_id": "502",
+      "check_in": "2026-12-20",
+      "check_out": "2026-12-21",
+      "status": "confirmed",
+      "trip_id": 4,
+      "city": "Delhi"
+    }
+  ]
+}
